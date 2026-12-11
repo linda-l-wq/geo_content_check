@@ -4,7 +4,7 @@
 
 Immer mehr Menschen suchen Informationen nicht mehr nur über klassische Links, sondern fragen direkt **ChatGPT, Perplexity oder Google AI Overviews**. Doch nach welchen Kriterien wählen KI-Systeme ihre Quellen aus?
 
-Genau hier setzt **GEO Content Check** an: Du fügst einen Artikel, Ratgeber oder Website-Text ein – und das Tool prüft Absatz für Absatz, wie verständlich, glaubwürdig und zitierfähig der Text für KI-Antworten ist. Am Ende bekommst du automatisch einen übersichtlichen **PDF-Report mit konkreten Verbesserungsvorschlägen** und einer fertig überarbeiteten Textversion.
+Genau hier setzt der **GEO Content Check** an: Du fügst einen Artikel, Ratgeber oder Website-Text ein – und das Tool prüft Absatz für Absatz, wie verständlich, glaubwürdig und zitierfähig der Text für KI-Antworten ist. Am Ende bekommst du automatisch einen übersichtlichen **PDF-Report mit konkreten Verbesserungsvorschlägen** und einer fertig überarbeiteten Textversion.
 
 ---
 
