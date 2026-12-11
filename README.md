@@ -1,46 +1,45 @@
-# geo_content_check
-GEO-Audit am Text - Ist mein Text GEO-freundlich?
-# GEO Content Check – KI-gestützter Text-Auditor & PDF-Report-Generator
+# 🚀 GEO Content Check – Texte fit für KI-Suchmaschinen machen
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/linda-l-wq/geo_content_check/blob/main/GEO_Content_Check.ipynb)
 
-Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und **Retrieval-Augmented Generation (RAG)**. Das Notebook analysiert Artikel, Ratgeber oder Landingpage-Texte Absatz für Absatz darauf, wie gut KI-Suchsysteme (z. B. Google AI Overviews, ChatGPT Search, Perplexity) die Inhalte extrahieren, verstehen und als Quelle zitieren können – und erstellt daraus automatisch einen strukturierten **PDF-Audit-Report**.
+Immer mehr Menschen suchen Informationen nicht mehr nur über klassische Links, sondern fragen direkt **ChatGPT, Perplexity oder Google AI Overviews**. Doch nach welchen Kriterien wählen KI-Systeme ihre Quellen aus?
+
+Genau hier setzt **GEO Content Check** an: Du fügst einen Artikel, Ratgeber oder Website-Text ein – und das Tool prüft Absatz für Absatz, wie verständlich, glaubwürdig und zitierfähig der Text für KI-Antworten ist. Am Ende bekommst du automatisch einen übersichtlichen **PDF-Report mit konkreten Verbesserungsvorschlägen** und einer fertig überarbeiteten Textversion.
 
 ---
 
-## Funktionen & Highlights
+## ✨ Was das Tool konkret macht
 
-* **6-Punkte-GEO/RAG-Analyse:** Prüft Texte systematisch auf:
-  - Direct-Answer-Snippets
-  - Fakten- & Statistikdichte* statt vager Aussagen
-  - Quellen- & Entitätsdichte (E-E-A-T)
-  - Chunks
-  - Maschinenlesbare Struktur
-* **Deterministisches Datenmodell (Structured Output):** Nutzt **Pydantic** (`BaseModel`) mit dem offiziellen **`google-genai` SDK**, um verlässliche, typgeprüfte Analyseergebnisse inklusive Priorisierung (`HOCH`, `MITTEL`, `NIEDRIG`), konkreten Formulierungsvorschlägen und einer überarbeiteten Master-Version zu erzeugen.
-* **Automatisierter PDF-Report:** Rendert die Ergebnisse über HTML/CSS und **WeasyPrint** als übersichtliches A4-PDF inklusive GEO-Score (`0–100`), Einzelstellen-Karten und fehlenden Content-Bausteinen.
-* **Interaktive Colab-Oberfläche:** Einfache Bedienung über `ipywidgets` ohne lokale Installation.
-
----
-
-## Tech-Stack
-
-* **Python** & **Google Colab**
-* **Google GenAI SDK** (`google-genai`)
-* **Pydantic** (Structured JSON Output & Validierung)
-* **WeasyPrint** & **Pango** (HTML/CSS-to-PDF-Rendering)
-* **ipywidgets** (Interaktives Formular im Notebook)
+* **Ehrliche Einschätzung (GEO-Score):** Zeigt auf einer Skala von 0 bis 100, wie gut dein Text aktuell von KI-Systemen erfasst und zitiert werden kann.
+* **Prüfung nach 6 klaren Kriterien:**
+  1. *Schnelle Antworten:* Werden wichtige Fragen direkt zu Beginn klar beantwortet?
+  2. *Konkrete Fakten statt vager Floskeln:* Stehen im Text echte Zahlen und Details statt allgemeiner Aussagen?
+  3. *Glaubwürdigkeit & Quellen:* Wirkt der Text fachlich fundiert und nachvollziehbar?
+  4. *Verständlichkeit einzelner Absätze:* Bleibt ein Absatz auch dann sinnvoll, wenn eine KI ihn einzeln herausgreift?
+  5. *Sachlicher Ton statt reiner Werbung:* Überzeugt der Inhalt durch Fakten statt durch Marketing-Superlative?
+  6. *Klare Struktur:* Ist der Text gut gegliedert (z. B. durch Listen, Zwischenüberschriften und Antwort-Blöcke)?
+* **Konkrete Textvorschläge:** Für jede schwache Stelle zeigt der Report nicht nur, *was* hakt, sondern liefert direkt einen ausformulierten Gegenvorschlag.
+* **Fertiger PDF-Report:** Alle Ergebnisse, fehlende Textbausteine und eine komplett überarbeitete Version werden automatisch als sauberes PDF zum Herunterladen erstellt.
 
 ---
 
-## Schnellstart in Google Colab
+## ▶️ So kannst du das Tool direkt ausprobieren (ohne Installation)
 
-1. Klicke oben auf den Button **„Open in Colab“** (oder öffne `GEO_Content_Check.ipynb` und wähle *Open in Colab*).
-2. Führe die Code-Zelle über den **Play-Button** aus (installiert automatisch alle benötigten Pakete und lädt das Eingabeformular).
-3. Trage deinen eigenen **Gemini API-Key** in das Feld *Gemini API-Key* ein (kostenlos erhältlich über [Google AI Studio](https://aistudio.google.com/)) – oder hinterlege ihn in deinen eigenen Colab-Secrets unter dem Namen `GEMINI_API_KEY`.
-4. Optional: Gib eine **Ziel-Suchanfrage** ein, füge deinen zu prüfenden Text ein und klicke auf **„GEO-Audit starten & PDF herunterladen“**.
+Das Projekt läuft komplett im Browser über **Google Colab** – du musst nichts auf deinem Computer installieren:
+
+1. Klicke oben auf den Button **„Open in Colab“**.
+2. Starte die Code-Zelle über den kleinen **Play-Button** oben links im Code-Feld (das richtet alles automatisch ein und öffnet das Formular).
+3. Trage deinen eigenen **Gemini API-Key** in das obere Eingabefeld ein (einen kostenlosen Key kannst du dir bei [Google AI Studio](https://aistudio.google.com/) erstellen).
+4. Füge deinen Text ein (optional auch eine gewünschte Suchanfrage) und klicke auf **„GEO-Audit starten & PDF herunterladen“**.
 
 ---
 
-## Hinweis zu API-Key & Datenschutz
+## 🔒 Hinweis zu API-Key & Datenschutz
 
-Aus Sicherheits- und Datenschutzgründen enthält dieses Repository **keinen fest hinterlegten API-Key**. Jeder Nutzer verwendet beim Ausführen seinen eigenen Gemini API-Key, sodass API-Kontingente und verarbeitete Textinhalte vollständig unter der eigenen Kontrolle bleiben.
+Aus Sicherheits- und Datenschutzgründen ist im Code **kein persönlicher API-Key gespeichert**. Jede Person nutzt beim Testen ihren eigenen Key – so bleiben Kosten und eingegebene Texte immer unter der eigenen Kontrolle.
+
+---
+
+## 🛠️ Verwendete Technologien (für Interessierte)
+
+Umgesetzt mit **Python**, **Google Colab**, dem **Google GenAI SDK**, **Pydantic** (für verlässliche, strukturierte Ausgaben), **WeasyPrint** (für die PDF-Erstellung) und **ipywidgets** (für die Benutzeroberfläche).
