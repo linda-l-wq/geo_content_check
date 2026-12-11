@@ -11,12 +11,12 @@ Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und *
 ## Funktionen & Highlights
 
 * **6-Punkte-GEO/RAG-Analyse:** Prüft Texte systematisch auf:
-  1. *Direct-Answer-Snippets* (Inverted Pyramid)
-  2. *Fakten- & Statistikdichte* statt vager Aussagen
-  3. *Quellen- & Entitätsdichte (E-E-A-T)*
-  4. *Chunk-Autonomie* für Vektor- und RAG-Systeme
-  5. *Sachliche Autorität* statt werblicher Floskeln
-  6. *Maschinenlesbare Struktur*
+  - Direct-Answer-Snippets* (Inverted Pyramid)
+  - Fakten- & Statistikdichte* statt vager Aussagen
+  - Quellen- & Entitätsdichte (E-E-A-T)*
+  - Chunk-Autonomie* für Vektor- und RAG-Systeme
+  - Sachliche Autorität* statt werblicher Floskeln
+  - Maschinenlesbare Struktur*
 * **Deterministisches Datenmodell (Structured Output):** Nutzt **Pydantic** (`BaseModel`) mit dem offiziellen **`google-genai` SDK**, um verlässliche, typgeprüfte Analyseergebnisse inklusive Priorisierung (`HOCH`, `MITTEL`, `NIEDRIG`), konkreten Formulierungsvorschlägen und einer überarbeiteten Master-Version zu erzeugen.
 * **Automatisierter PDF-Report:** Rendert die Ergebnisse über HTML/CSS und **WeasyPrint** als übersichtliches A4-PDF inklusive GEO-Score (`0–100`), Einzelstellen-Karten und fehlenden Content-Bausteinen.
 * **Interaktive Colab-Oberfläche:** Einfache Bedienung über `ipywidgets` ohne lokale Installation.
