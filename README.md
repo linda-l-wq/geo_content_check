@@ -12,12 +12,12 @@ Genau hier setzt der **GEO Content Check** an: Du fügst einen Artikel, Ratgeber
 
 - **Ehrliche Einschätzung (GEO-Score):** Zeigt auf einer Skala von 0 bis 100, wie gut dein Text aktuell von KI-Systemen erfasst und zitiert werden kann.
 - **Prüfung nach 7 klaren Kriterien:**
-- * Entitäten & Semantik:* Werden Tools, Marken, Begriffe und Bezüge beim Namen genannt statt vage umschrieben?
+- Entitäten & Semantik:* Werden Tools, Marken, Begriffe und Bezüge beim Namen genannt statt vage umschrieben?
 - Werden wichtige Fragen direkt zu Beginn klar beantwortet?
 - *Konkrete Fakten:* Stehen im Text echte Zahlen und Details statt allgemeiner Aussagen?
 - *Glaubwürdigkeit & Quellen:* Wirkt der Text fachlich fundiert und nachvollziehbar?
 - Bleibt ein Absatz auch dann sinnvoll, wenn eine KI ihn einzeln herausgreift?
-- * Struktur:* Ist der Text gut gegliedert (z. B. durch Listen, Zwischenüberschriften und Antwort-Blöcke)?
+- Struktur:* Ist der Text gut gegliedert (z. B. durch Listen, Zwischenüberschriften und Antwort-Blöcke)?
 - **Entitäten- & Semantik-Check:** Zeigt gezielt, welche Begriffe oder Entitäten im Text eindeutig sind, wo vage Platzhalter stecken und wie man sie präziser formuliert.
 - **Konkrete Textvorschläge:** Für jede schwache Stelle zeigt der Report nicht nur, *was* hakt, sondern liefert direkt einen ausformulierten Gegenvorschlag.
 - **Fertiger PDF-Report:** Alle Ergebnisse (inklusive Entitäten-Check), fehlende Textbausteine und eine komplett überarbeitete Version werden automatisch als PDF zum Herunterladen erstellt.
