@@ -32,6 +32,7 @@ Das Projekt läuft komplett im Browser über **Google Colab** – du musst nicht
 2. Starte die Code-Zelle über den kleinen **Play-Button** oben links im Code-Feld (das richtet alles automatisch ein und öffnet das Formular).
 3. Trage deinen eigenen **Gemini API-Key** in das obere Eingabefeld ein (einen kostenlosen Key kannst du dir bei [Google AI Studio](https://aistudio.google.com/) erstellen).
 4. Füge deinen Text ein (optional auch eine gewünschte Suchanfrage) und klicke auf **„GEO-Audit starten & PDF herunterladen“**.
+5. Tipp: Längere Texte in mehrere Teilanfragen unterteilen, da die KI bei langen Texten sonst leicht Details übersieht oder oberflächlich wird – in kleineren Portionen bleibt das Ergebnis genauer und leichter steuerbar.
 
 ---
 
@@ -41,6 +42,6 @@ Aus Sicherheits- und Datenschutzgründen ist im Code **kein persönlicher API-Ke
 
 ---
 
-## Verwendete Technologien (für Interessierte)
+## Verwendete Technologien
 
 Umgesetzt mit **Python**, **Google Colab**, dem **Google GenAI SDK**, **Pydantic** (für verlässliche, strukturierte Ausgaben), **WeasyPrint** (für die PDF-Erstellung) und **ipywidgets** (für die Benutzeroberfläche).
