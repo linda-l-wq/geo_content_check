@@ -1,2 +1,2 @@
 # geo_content_check
-Kleines GEO-Audit
+GEO-Audit am Text - Ist mein Text GEO-freundlich?
