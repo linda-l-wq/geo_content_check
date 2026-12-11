@@ -1,6 +1,6 @@
 # geo_content_check
 GEO-Audit am Text - Ist mein Text GEO-freundlich?
-# 🚀 GEO Content Check – KI-gestützter Text-Auditor & PDF-Report-Generator
+# GEO Content Check – KI-gestützter Text-Auditor & PDF-Report-Generator
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/linda-l-wq/geo_content_check/blob/main/GEO_Content_Check.ipynb)
 
@@ -8,7 +8,7 @@ Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und *
 
 ---
 
-## ✨ Funktionen & Highlights
+## Funktionen & Highlights
 
 * **6-Punkte-GEO/RAG-Analyse:** Prüft Texte systematisch auf:
   1. *Direct-Answer-Snippets* (Inverted Pyramid)
@@ -23,7 +23,7 @@ Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und *
 
 ---
 
-## 🛠️ Tech-Stack
+## Tech-Stack
 
 * **Python** & **Google Colab**
 * **Google GenAI SDK** (`google-genai`)
@@ -33,7 +33,7 @@ Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und *
 
 ---
 
-## ▶️ Schnellstart in Google Colab
+## Schnellstart in Google Colab
 
 1. Klicke oben auf den Button **„Open in Colab“** (oder öffne `GEO_Content_Check.ipynb` und wähle *Open in Colab*).
 2. Führe die Code-Zelle über den **Play-Button** aus (installiert automatisch alle benötigten Pakete und lädt das Eingabeformular).
@@ -42,6 +42,6 @@ Ein interaktives Python-Tool für **Generative Engine Optimization (GEO)** und *
 
 ---
 
-## 🔒 Hinweis zu API-Key & Datenschutz
+## Hinweis zu API-Key & Datenschutz
 
 Aus Sicherheits- und Datenschutzgründen enthält dieses Repository **keinen fest hinterlegten API-Key**. Jeder Nutzer verwendet beim Ausführen seinen eigenen Gemini API-Key, sodass API-Kontingente und verarbeitete Textinhalte vollständig unter der eigenen Kontrolle bleiben.
